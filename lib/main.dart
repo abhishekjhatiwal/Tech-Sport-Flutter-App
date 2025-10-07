@@ -7,7 +7,7 @@ void main() {
 }
 
 class SportsSkillsApp extends StatelessWidget {
-  const SportsSkillsApp({Key? key}) : super(key: key);
+  const SportsSkillsApp({super.key});
 
   @override
   Widget build(BuildContext context) {
